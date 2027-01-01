@@ -17,7 +17,9 @@ function Navbar() {
     (total, item) => 
       total + item.quantity,  
     0  
-  );
+  );  
+
+  
             
   return (
     <>

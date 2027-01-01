@@ -11,14 +11,13 @@
         reviews: 1850,
         discount: "17%",
         isAvailable: true,
-        image: "https://images.samsung.com/is/image/samsung/p6pim/in/f2607/gallery/in-galaxy-z-fold8-ultra-f976-sm-f976bzvdins-thumb-553719085"
+        image: "https://images.samsung.com/is/image/samsung/p6pim/in/f2607/gallery/in-galaxy-z-fold8-ultra-f976-sm-f976bzvdins-thumb-553719085?utm_source=chatgpt.com"
       },
       {
         id: 2,
         name: "Apple iPhone 15",
         category: "Electronics",
         price: "59,999",
-        originalPrice: "69,999",
         rating: 4.8,
         reviews: 2450,
         discount: "14%",
@@ -32,7 +31,6 @@
         price: "24,999",
         originalPrice: "27,999",
         rating: 4.5,
-        reviews: 1250,
         discount: "11%",
         isAvailable: true,
         image: "https://images.unsplash.com/photo-1598327105666-5b89351aff97?w=500"

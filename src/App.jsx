@@ -13,12 +13,11 @@ import Contact from './pages/Contact'
 import { ShopKartProvider } from './context/ShopKartContext'
 
 
-
-
 function App() {
+
   return (
 
-    <ShopKartProvider>
+    <ShopKartProvider> 
 
       <Navbar />
 
@@ -53,6 +52,6 @@ function App() {
 
 export default App
 
-// index.html  -> main.jsx -> App.jsx  
+// index.html  -> main.jsx -> App.jsx
 
 // BrowserRouter -> Routes -> Route 

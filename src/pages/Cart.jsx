@@ -1,4 +1,4 @@
-import React, { useContext, useEffect, useState } from 'react'
+import React, { useContext, useState } from 'react'
 import delet from "../assets/icons/delete.svg"
 import coupon from "../assets/icons/coupon.svg"
 import shield from "../assets/icons/shield.svg"
@@ -6,19 +6,14 @@ import { Link } from 'react-router-dom'
 import './Cart.css'
 import { ShopKartContext } from "../context/ShopKartContext";
 
-const getNumericPrice = (price) => Number(String(price).replace(/,/g, ""))
+const getNumericPrice = (price) =>
+  Number(String(price).replace(/₹|,/g, "").trim())
 
 function Cart() {      
+
   const { cart, dispatch } = useContext(ShopKartContext);
 
   const [orderPlaced, setOrderPlaced] = useState(false);
-
-  useEffect(() => { 
-    cart.forEach((item) => {
-      const price = getNumericPrice(item.price);
-      console.log("Item price:", price, typeof price);
-    });
-  }, [cart]);
 
   const totalQuantity = cart.reduce(
     (total, item) => total + Number(item.quantity),
@@ -53,9 +48,7 @@ function Cart() {
 
   const totalAmount = subtotal - discount + shipping;
 
- 
-
-
+  
 
   return (
 
@@ -73,7 +66,7 @@ function Cart() {
 
           <h2> Your Cart is Empty </h2>
 
-          <p> Add some products to your cart
+          <p> Add some products to your cart 
             to continue shopping.
           </p>
 
@@ -83,7 +76,9 @@ function Cart() {
 
         </div>
 
-        </div>
+        </div> 
+
+        
 
       ) : (
         <>
@@ -208,7 +203,7 @@ function Cart() {
               <span>₹{subtotal.toLocaleString("en-IN")}</span>
             </div>
 
-            <div className="summary-row discount-row">
+            <div className="summary-row discount-row"> 
               <span>Discount</span>
               <span>−₹{discount.toLocaleString("en-IN")}</span>
             </div>
@@ -223,7 +218,7 @@ function Cart() {
 
             <div className="summary-divider"></div>
 
-            <div className="summary-total">
+            <div className="summary-total"> 
               <span>Total Amount</span>
               <strong>₹{totalAmount.toLocaleString("en-IN")}</strong>
             </div>
@@ -238,7 +233,7 @@ function Cart() {
             <button type="button" className="coupon-btn">
               <img src={coupon} alt="" />
               Apply Coupon
-            </button>
+            </button> 
           </div>
 
           {/* Secure Payment */}
